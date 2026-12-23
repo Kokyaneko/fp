@@ -2,7 +2,7 @@
 
 int main(int argc, char *argv[]){
     if(argc == 1){
-        cout<<"Too few arguments...";
+        cout<<"Too few arguments...\n";
         return 1;
     }
 
@@ -11,12 +11,22 @@ int main(int argc, char *argv[]){
         inp.push_back(argv[i]);
     }
 
+    const char *home_char = getenv("HOME");
+    if(home_char){
+        cout<<"$HOME is undefined...\n";
+        return 0;
+    } else {
+        string home = home_char;
+    }
+
     if(inp[1] == "push"){
-        push(inp);
+        push(argc,inp);
     } else if(inp[1] == "search"){
-        search(inp);
+        search(argc,inp);
     } else if(inp[1] == "pull"){
-        pull(inp);
+        pull(argc,inp);
+    } else {
+        help();
     }
 
     return 0;
