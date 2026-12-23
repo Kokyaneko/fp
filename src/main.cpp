@@ -12,19 +12,18 @@ int main(int argc, char *argv[]){
     }
 
     const char *home_char = getenv("HOME");
-    if(home_char){
+    if(!home_char){
         cout<<"$HOME is undefined...\n";
         return 0;
-    } else {
-        string home = home_char;
     }
+    string home = home_char;
 
     if(inp[1] == "push"){
-        push(argc,inp);
+        push(argc,home,inp);
     } else if(inp[1] == "search"){
-        search(argc,inp);
+        search(argc,home,inp);
     } else if(inp[1] == "pull"){
-        pull(argc,inp);
+        pull(argc,home,inp);
     } else {
         help();
     }
