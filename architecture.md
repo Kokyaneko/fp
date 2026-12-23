@@ -13,6 +13,8 @@
 * ``help`` - コマンドのヘルプを表示。
 
 #### 実用例
-``fp push a.txt`` - a.txtを$HOME/.fpディレクトリに格納する。 バックアップファイル.fp/.a.txtが存在するなら、破棄する。
-``fp search a.txt`` - a.txtが格納されているかを確認する。
-``fp pull a.txt`` - a.txtを取り出す。このとき、$HOME/.fp/a.txtを.a.txtにrenameして、バックアップとして保存しておく。
+* ``fp push a.txt`` - a.txtを$HOME/.fpディレクトリに格納する。 バックアップファイル.fp/.a.txtが存在するなら、破棄する。
+* ``fp search a.txt`` - a.txtが格納されているかを確認する。
+* ``fp pull a.txt`` - a.txtを取り出す。このとき、$HOME/.fp/a.txtを.a.txtにrenameして、バックアップとして保存しておく。
+
+また、push/search/pullは複数ファイルを同時に扱えるものとする。

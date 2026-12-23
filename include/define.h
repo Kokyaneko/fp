@@ -6,6 +6,8 @@
 using namespace std;
 namespace fs = filesystem;
 
-int push(vector<string>& inp);
-int search(vector<string>& inp);
-int pull(vector<string>& inp);
+int push(int argc, vector<string>& inp);
+int search(int argc, vector<string>& inp);
+int pull(int argc, vector<string>& inp);
+
+int help();
