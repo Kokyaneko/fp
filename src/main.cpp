@@ -1,11 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <string>
-using namespace std;
-
-int push(vector<string>& inp);
-int search(vector<string>& inp);
-int pull(vector<string>& inp);
+#include "../include/define.h"
 
 int main(int argc, char *argv[]){
     if(argc == 1){
@@ -26,17 +19,5 @@ int main(int argc, char *argv[]){
         pull(inp);
     }
 
-    return 0;
-}
-
-int push(vector<string>& inp){
-    return 0;
-}
-
-int search(vector<string>& inp){
-    return 0;
-}
-
-int pull(vector<string>& inp){
     return 0;
 }
