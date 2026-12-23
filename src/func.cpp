@@ -11,6 +11,22 @@ int push(int argc, string home, vector<string>& inp){
 
     for(int i=2;i<argc;i++){
         fs::path full_path = fs::path(home) / ".fp" / fs::path(inp[i]).filename();
+
+        if(!(fs::exists(inp[i]))){
+            cout<<inp[i]<<" does not exist! skipped.\n";
+            continue;
+        }
+
+        if(fs::exists(full_path)){
+            cout<<inp[i]<<" already exists. Do you want overwrite this file?:";
+            string ok;
+            cin>>ok;
+            if(!(ok == "y" or ok=="yes" or ok=="Y" or ok=="Yes")){
+                continue;
+            }
+            fs::remove(full_path);
+        }
+
         fs::copy(inp[i], full_path);
         fs::remove(inp[i]);
     }
