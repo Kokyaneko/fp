@@ -45,6 +45,14 @@ int search(int argc, string home, vector<string>& inp){
     return 0;
 }
 
+int showall(string home){
+    return 0;
+}
+
+int fp_delete(int argc, string home, vector<string>& inp){
+    return 0;
+}
+
 int pull(int argc, string home, vector<string>& inp){
     return 0;
 }

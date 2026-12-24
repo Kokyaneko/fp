@@ -22,6 +22,10 @@ int main(int argc, char *argv[]){
         push(argc,home,inp);
     } else if(inp[1] == "search"){
         search(argc,home,inp);
+    } else if(inp[1] == "showall"){
+        showall(home);
+    } else if(inp[1] == "delete"){
+        fp_delete(argc,home,inp);
     } else if(inp[1] == "pull"){
         pull(argc,home,inp);
     } else {
