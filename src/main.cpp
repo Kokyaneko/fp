@@ -25,6 +25,7 @@ int main(int argc, char *argv[]){
     } else if(inp[1] == "pull"){
         pull(argc,home,inp);
     } else {
+        cout<<"Bad input!\n";
         help();
     }
 
