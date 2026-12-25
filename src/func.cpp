@@ -36,11 +36,12 @@ int push(int argc, string home, vector<string>& inp){
 int search(int argc, string home, vector<string>& inp){
     fs::path full_path = fs::path(home)/".fp";
     for(int i=2;i<argc;i++){
-        bool ok = false;
+        string ok = "";
         for(auto it : fs::directory_iterator(full_path)){
-            if(it.path().filename().string() == inp[i]) ok=true;
+            string lsname =  it.path().filename().string();
+            if(lsname.find(inp[i]) != string::npos) ok=lsname;
         }
-        cout<<inp[i]<<(ok ? " is found!\n" : " is not found...\n");
+        cout<<(ok!="" ? ok+" is found!\n" : inp[i]+" is not found...\n");
     }
     return 0;
 }

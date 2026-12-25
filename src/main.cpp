@@ -14,7 +14,7 @@ int main(int argc, char *argv[]){
     const char *home_char = getenv("HOME");
     if(!home_char){
         cout<<"$HOME is undefined...\n";
-        return 0;
+        return 1;
     }
     string home = home_char;
 
